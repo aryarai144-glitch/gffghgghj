@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Attendance Management System</h1>
+
+<!-- AUTH SECTION -->
+<div id="authBox">
+    <h2>Teacher Login / Register</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="registerUser()">Register</button>
+    <button onclick="loginUser()">Login</button>
+</div>
+
+<!-- APP SECTION -->
+<div id="app" style="display:none;">
+
+    <button class="logout" onclick="logoutUser()">Logout</button>
+
+    <h2>Add Student</h2>
+    <input id="rollNo" placeholder="Roll Number">
+    <input id="studentName" placeholder="Student Name">
+    <button onclick="addStudent()">Add Student</button>
+
+    <h2>Take Attendance</h2>
+    <input type="date" id="attendanceDate">
+    <div id="studentList"></div>
+    <button onclick="saveAttendance()">Save Attendance</button>
+
+    <h2>Show Attendance (Date-wise)</h2>
+    <input type="date" id="viewDate">
+    <button onclick="showAttendance()">Show</button>
+    <div id="attendanceResult"></div>
+
+    <h2>Compile Weekly Attendance</h2>
+    <input type="week" id="weekInput">
+    <button onclick="compileWeekly()">View Weekly</button>
+    <div id="weeklyResult"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
